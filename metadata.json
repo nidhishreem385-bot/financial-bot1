@@ -1,0 +1,6 @@
+{
+  "name": "Financial Bot",
+  "description": "AI-Powered Bilingual Personal Finance Assistant with real-time budgeting, expense tracking, savings goals, financial education, and voice-enabled English & Kannada AI chat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
